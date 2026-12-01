@@ -50,7 +50,7 @@
       "api": "https://ys.cxkjg.cn/api/provide/vod?source=4118858385",
       "filterable": 1,
       "key": "source_4118858385",
-      "name": "📡 WS",
+      "name": "📡 无广",
       "quickSearch": 1,
       "searchable": 1,
       "type": 1
@@ -65,15 +65,6 @@
       "type": 1
     },
     {
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=1208629981",
-      "filterable": 1,
-      "key": "source_1208629981",
-      "name": "📡 HD(SN)",
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 1
-    },
-    {
       "api": "https://ys.cxkjg.cn/api/provide/vod?source=2761253814",
       "filterable": 1,
       "key": "source_2761253814",
@@ -83,28 +74,10 @@
       "type": 1
     },
     {
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=4194624554",
-      "filterable": 1,
-      "key": "source_4194624554",
-      "name": "📡 U酷",
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 1
-    },
-    {
       "api": "https://ys.cxkjg.cn/api/provide/vod?source=4247318859",
       "filterable": 1,
       "key": "source_4247318859",
       "name": "📡 光速",
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 1
-    },
-    {
-      "api": "https://ys.cxkjg.cn/api/provide/vod?source=531717376",
-      "filterable": 1,
-      "key": "source_531717376",
-      "name": "📡 樱花",
       "quickSearch": 1,
       "searchable": 1,
       "type": 1
