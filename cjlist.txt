@@ -68,10 +68,10 @@ source_2680151544|📡 金鹰|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?s
 source_3848762792|📡 闪电|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=3848762792
 source_1840804598|📡 非凡|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=1840804598
 source_1470828922|📡 量子|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=1470828922
-source_4118858385|📡 无广|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=4118858385
-source_1016684692|📡 速博|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=1016684692
+source_4118858385|📡 无广有点卡|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=4118858385
 source_2761253814|📡 红牛|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=2761253814
 source_4247318859|📡 光速|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=4247318859
+source_3764664296|📡 速播|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=3764664296
 IK|IK|type: 1|api: https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/
 haiwaikan|海外看(墙外)|type: 1|api: https://haiwaikan.com/api.php/provide/vod
 小灯塔科学|🌏小灯塔科学|type: 1|api: csp_Bili
@@ -96,6 +96,7 @@ site_mwek85v84fy7d|速播资源|type: 1|api: https://subocaiji.com/api.php/provi
 site_mwek9i4l1p0tt|闪电资源|type: 1|api: http://sdzyapi.com/api.php/provide/vod/?ac=list
 site_mwekapidnvcvu|丫丫资源|type: 1|api: https://cj.yayazy.net/api.php/provide/vod/?ac=list
 柚子资源|🍊柚子资源|type: 0|api: https://api.yzzy-api.com/inc/api.php
+source_1016684692|📡 速博|type: 1|api: https://ys.cxkjg.cn/api/provide/vod?source=1016684692
 lezi|🍀乐子资源|type: 1|api: https://cj.lziapi.com/api.php/provide/vod
 haihua|🍀海豚资源|type: 1|api: https://hhzyapi.com/api.php/provide/vod
 feifancj|🍀非凡采集|type: 1|api: http://cj.ffzyapi.com/api.php/provide/vod
