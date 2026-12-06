@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.gitcode.com/2501_90909032/oooo/blobs/7037162610e64b8810b46af07404a9021f1c0d93/261129.jar;md5;ecb9a88fae53033b6e42ba571ddeb31c",
+  "spider": "https://raw.gitcode.com/2501_90909032/oooo/blobs/b4c2d71ed88e028c7a4878181804026db30f333a/261206.jar;md5;fca8d414a334c6cb753c0b4966619c1e",
   "wallpaper": "https://t.alcy.cc/fj",
   "logo": "https://img.meituan.net/poiugc/018d4112d5aaf3d0982bb6bbc2bf71b2292451.gif",
   "sites": [
@@ -496,6 +496,15 @@
       "name": "🐧咕噜丨蓝光秒播",
       "type": 3,
       "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小小苹果",
+      "name": "🍎小苹果丨秒播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/小苹果APP.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1200,6 +1209,18 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "咪咕TV直播",
+      "type": 1,
+      "url": "http://www.52top.com.cn:678/downloads/migu.txt"
+    },
+    {
+      "name": "央视TV直播",
+      "type": 1,
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     }
   ],
   "parses": [
