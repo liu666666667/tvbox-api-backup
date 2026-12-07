@@ -1163,6 +1163,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "cxys1",
+      "name": "🎬┃创享影视┃全站",
+      "type": 1,
+      "api": "https://cxys1.top/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
