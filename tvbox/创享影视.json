@@ -69,16 +69,6 @@
       ]
     }
   ],
-  "lives": [
-    {
-      "name": "创享影视直播",
-      "type": 0,
-      "playerType": 1,
-      "url": "https://cxys1.top/static/tvbox/live.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    }
-  ],
   "parses": [
     {
       "name": "Json聚合",
