@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.gitcode.com/2501_90909032/oooo/blobs/2c121a049d9dfa3985358b1f83485ef2675018d7/261208.jar;md5;f89c85e7f136de0d98c833b84e14df10",
+  "spider": "https://raw.gitcode.com/2501_90909032/oooo/blobs/a3a39b70e7cbe89be6bc93de0860043dfe85b8f9/261210.jar;md5;268d5ebbd84009e052e12c2d635385ab",
   "wallpaper": "https://t.alcy.cc/fj",
   "logo": "https://img.meituan.net/poiugc/018d4112d5aaf3d0982bb6bbc2bf71b2292451.gif",
   "sites": [
@@ -1209,6 +1209,18 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "咪咕TV直播",
+      "type": 1,
+      "url": "http://www.52top.com.cn:678/downloads/migu.txt"
+    },
+    {
+      "name": "央视TV直播",
+      "type": 1,
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
     }
   ],
   "parses": [
