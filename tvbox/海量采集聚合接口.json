@@ -68,9 +68,9 @@
     },
     {
       "key": "jisu",
-      "name": "🍀极速资源",
+      "name": "极速资源",
       "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -563,9 +563,9 @@
     },
     {
       "key": "百度",
-      "name": "百度",
+      "name": "🎏百度┃采集",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
